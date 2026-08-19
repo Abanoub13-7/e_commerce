@@ -1,0 +1,13 @@
+{
+  "name": "devoo-worker",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Devoo Enterprise v2 — Cloudflare Workers + Static Assets foundation (Phase 1)",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}
